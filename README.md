@@ -56,3 +56,4 @@ reCAPTCHA provides a reCAPTCHA eZ publish datatype that can be used in user regi
 
 [https://github.com/se7enxweb/recaptcha](https://github.com/se7enxweb/recaptcha "https://github.com/se7enxweb/recaptcha")
 
+**Official status:** Officially Supported for Exponential 6.

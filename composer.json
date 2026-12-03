@@ -32,6 +32,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "recaptcha",
         "ezpublish-legacy-extension-name": "recaptcha"
     }
