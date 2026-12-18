@@ -79,15 +79,10 @@ class reCAPTCHATemplateOperator {
         }
         else
         {
-             // Run the HTML generation code from the reCAPTCHA PHP library
-             if( $_SERVER['SERVER_PORT'] == 443 )
-             {
-                 $operatorValue = recaptcha_get_html( $key, '', true );
-             }
-             else
-             {
-                 $operatorValue = recaptcha_get_html( $key, '', false );
-             }
+             // Run the HTML generation code from the reCAPTCHA PHP library.
+             // Always over https: Google serves api.js only there, and behind a TLS proxy
+             // SERVER_PORT is the backend port, so an http:// script would be blocked as mixed content.
+             $operatorValue = recaptcha_get_html( $key, '', true );
 
              break;
          }
