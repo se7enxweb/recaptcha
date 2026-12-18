@@ -52,3 +52,12 @@ http://projects.ez.no/recaptcha/forum/general/compatibility_patch_for_ez4_1_3#ms
 - Added: `[Verify] MinimumScore` (default 0.5): with `Type=v3` an answer passes only with at least this score.
 - Updated: A failed verification sets `is_valid` to false explicitly.
 - Updated: `ezinfo.php` and `extension.xml` state 1.4.16.
+
+## 1.4.19 (2026-12-18)
+
+- Updated: The reCAPTCHA script always loads over https. The template operator chose `http://` unless `SERVER_PORT`
+  was 443, so behind a TLS proxy (which reaches PHP on its backend port) a page served over https loaded `api.js` over
+  http and the browser blocked it as mixed content, leaving the form without its captcha. `RECAPTCHA_API_SERVER`
+  points to https as well.
+- Updated: PHP 8.6 is in the CI matrix.
+- Updated: `ezinfo.php` and `extension.xml` state 1.4.19.

@@ -25,7 +25,7 @@ class recaptchaInfo
     {
         return array(
             'Name' => "reCAPTCHA Exponential Integration",
-            'Version' => "1.4.18",
+            'Version' => "1.4.19",
             'Official status' => "Supported",
             'Author' => "<a href='http://www.stuffandcontent.com'>Bruce Morrison</a>",
             'Maintainer' => "<a href='https://se7enx.com'>7x</a>",
